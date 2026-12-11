@@ -1,0 +1,5 @@
+{
+  "threshold": 8.400886344909637,
+  "method": "calibration percentile without labels",
+  "percentile": 99.5
+}

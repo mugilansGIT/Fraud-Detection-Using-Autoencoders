@@ -1,0 +1,2 @@
+precision,recall,f1,average_precision_pr_auc,true_positives,false_positives,true_negatives,false_negatives,known_fraud_cases,known_fraud_cases_detected,missed_fraud_cases,total_flagged_transactions,percentage_flagged,false_positive_rate,threshold,method,device,epochs,training_rows,calibration_rows,test_rows,calibration_percentile
+0.04897959183673469,0.12903225806451613,0.07100591715976332,0.04092503994597683,12,233,56636,81,93,12,81,245,0.4301113022716899,0.0040971355219891325,8.400886344909637,PyTorch Autoencoder,cpu,30,170884,56961,56962,99.5

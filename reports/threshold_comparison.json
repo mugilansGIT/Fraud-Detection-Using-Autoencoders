@@ -1,0 +1,26 @@
+[
+  {
+    "percentile": 99.0,
+    "threshold": 5.243788433074996,
+    "precision": 0.058027079303675046,
+    "recall": 0.3225806451612903,
+    "f1": 0.09836065573770492,
+    "total_flagged_transactions": 517
+  },
+  {
+    "percentile": 99.5,
+    "threshold": 8.400886344909637,
+    "precision": 0.04897959183673469,
+    "recall": 0.12903225806451613,
+    "f1": 0.07100591715976332,
+    "total_flagged_transactions": 245
+  },
+  {
+    "percentile": 99.9,
+    "threshold": 21.97831359863352,
+    "precision": 0.07142857142857142,
+    "recall": 0.043010752688172046,
+    "f1": 0.053691275167785234,
+    "total_flagged_transactions": 56
+  }
+]
